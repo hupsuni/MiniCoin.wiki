@@ -12,7 +12,7 @@
 5. [Technical Details](#technical-details)
 6. [How to run MiniCoin](#how-to-run-minicoin)
     
-    6.1 [Start the Bootstrap Server](#step-1-start-the-boostrap-server)
+    6.1 [Start the Bootstrap Server](#step-1-start-the-bootstrap-server)
 
     6.2a [The easy way](#step-2-the-easy-way)
 
