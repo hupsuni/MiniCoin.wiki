@@ -14,9 +14,9 @@
     
     6.1 [Start the Bootstrap Server](#step-1-start-the-bootstrap-server)
 
-    6.2a [The easy way](#step-2-the-easy-way)
+    6.2a [The easy way](#step-2-the-easy-way-recommended)
 
-    6.2b [The "hard" way](#step-2-the-hard-way)
+    6.2b [The "hard" way](#step-2-the-hard-way-no-user-interface)
 
 7. [The MiniCoin UI](#the-minicoin-user-interface)
 
