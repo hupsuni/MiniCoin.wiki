@@ -2,11 +2,11 @@
 2. [What it is](#what-it-is)
 3. [What it does](#what-it-does)
 
-    3.1 [Bootstrap Server](##the-boostrap-server)
+    3.1 [Bootstrap Server](#the-bootstrap-server)
 
-    3.2 [MiniCoin Nodes](##the-minicoin-nodes)
+    3.2 [MiniCoin Nodes](#the-minicoin-nodes)
     
-    3.3 [Mining](##mining)
+    3.3 [Mining](#mining)
 
 4. [The ledger, blockchain, blocks and validation](#the-ledger-blockchain-blocks-and-validation)
 5. [Technical Details](#technical-details)
